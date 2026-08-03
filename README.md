@@ -1,7 +1,7 @@
 # 😎 Hey! Nice to see you.
 
 Welcome to my page! <br>
-I'm **Satyam Subham Sahoo**, an Industrial Engineering dual-degree student at **IIT Kharagpur**, minoring in AI & CS[cite: 2, 3]. <br>
+I'm **Satyam Subham Sahoo**, an Industrial and Systems Engineering dual-degree student at **IIT Kharagpur**, minoring in Computer Science. <br>
 Currently building computer vision pipelines and preparing for my upcoming role as an **AI/ML Intern at BlackRock (Summer 2027)**.
 
 ### 💻 Things I code with
