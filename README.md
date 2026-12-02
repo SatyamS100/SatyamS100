@@ -39,11 +39,3 @@ I architected a multi-agent NLP pipeline that ingests real-time data from Reddit
 I developed a containerized five-stage AI pipeline that parses CVs to generate role-specific questions and evaluates candidate video responses using multimodal LLM agents[cite: 2]. The system transcribes audio using WhisperX, extracts emotional data via DeepFace, and serializes these multi-layered insights into structured JSON format[cite: 2]. The entire Docker-containerized architecture is served through a manager dashboard featuring per-candidate playback and multimodal hire verdicts[cite: 2].
 
 ---
-
-### 🌍 Where to find me
-
-<p>
-  <a href="https://github.com/SatyamS100"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://linkedin.com/in/https://www.linkedin.com/in/satyamsubham100/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:satyamsubham100@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
