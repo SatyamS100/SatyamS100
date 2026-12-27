@@ -1,7 +1,7 @@
 # 😎 Hey! Nice to see you.
 
 Welcome to my page! <br>
-I'm **Harshvardhan Khumkar**, an Mechanical Engineering student at **IIT Kharagpur**. <br>
+I'm **Satyam Subham Sahoo**, an Mechanical Engineering student at **IIT Kharagpur**. <br>
 
 ### 💻 Things I code with
 
